@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#131b3a"/>
+    </linearGradient>
+    <radialGradient id="blob1" cx="20%" cy="18%" r="60%">
+      <stop offset="0" stop-color="#5b8dff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#5b8dff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx="88%" cy="20%" r="60%">
+      <stop offset="0" stop-color="#ff57a6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ff57a6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#blob1)"/>
+  <rect width="1200" height="675" fill="url(#blob2)"/>
+
+  <!-- navbar -->
+  <rect x="60" y="28" width="1080" height="68" rx="16" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.16)"/>
+  <text x="92" y="72" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">🎬 Movie App</text>
+  <rect x="660" y="46" width="90" height="34" rx="12" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="684" y="68" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="14">Movies</text>
+  <rect x="760" y="46" width="105" height="34" rx="12" fill="rgba(245,158,11,0.85)"/>
+  <text x="783" y="68" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Favorites</text>
+  <rect x="880" y="46" width="150" height="34" rx="12" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="895" y="68" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="14">Language: ID</text>
+  <rect x="1040" y="46" width="80" height="34" rx="12" fill="rgba(239,68,68,0.92)"/>
+  <text x="1058" y="68" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Logout</text>
+
+  <!-- content card -->
+  <rect x="60" y="120" width="1080" height="520" rx="18" fill="rgba(255,255,255,0.92)" stroke="rgba(0,0,0,0.08)"/>
+  <text x="95" y="170" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">❤️ Favorites</text>
+  <text x="95" y="195" fill="#6b7280" font-family="Inter, Arial, sans-serif" font-size="13">Saved movies</text>
+
+  <!-- grid of favorites -->
+  <g transform="translate(95, 230)">
+    <g>
+      <rect width="240" height="330" rx="16" fill="#fff" stroke="rgba(0,0,0,0.10)"/>
+      <rect x="0" y="0" width="240" height="210" fill="#e5e7eb"/>
+      <text x="16" y="242" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Movie Title</text>
+      <text x="16" y="264" fill="#6b7280" font-family="Inter, Arial, sans-serif" font-size="12">2020</text>
+      <rect x="16" y="286" width="208" height="30" rx="10" fill="rgba(239,68,68,0.92)"/>
+      <text x="95" y="306" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">Remove</text>
+    </g>
+    <g transform="translate(260,0)">
+      <rect width="240" height="330" rx="16" fill="#fff" stroke="rgba(0,0,0,0.10)"/>
+      <rect x="0" y="0" width="240" height="210" fill="#e5e7eb"/>
+      <text x="16" y="242" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Movie Title</text>
+      <text x="16" y="264" fill="#6b7280" font-family="Inter, Arial, sans-serif" font-size="12">2017</text>
+      <rect x="16" y="286" width="208" height="30" rx="10" fill="rgba(239,68,68,0.92)"/>
+      <text x="95" y="306" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">Remove</text>
+    </g>
+    <g transform="translate(520,0)">
+      <rect width="240" height="330" rx="16" fill="#fff" stroke="rgba(0,0,0,0.10)"/>
+      <rect x="0" y="0" width="240" height="210" fill="#e5e7eb"/>
+      <text x="16" y="242" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Movie Title</text>
+      <text x="16" y="264" fill="#6b7280" font-family="Inter, Arial, sans-serif" font-size="12">2013</text>
+      <rect x="16" y="286" width="208" height="30" rx="10" fill="rgba(239,68,68,0.92)"/>
+      <text x="95" y="306" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">Remove</text>
+    </g>
+    <g transform="translate(780,0)">
+      <rect width="240" height="330" rx="16" fill="#fff" stroke="rgba(0,0,0,0.10)"/>
+      <rect x="0" y="0" width="240" height="210" fill="#e5e7eb"/>
+      <text x="16" y="242" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Movie Title</text>
+      <text x="16" y="264" fill="#6b7280" font-family="Inter, Arial, sans-serif" font-size="12">2009</text>
+      <rect x="16" y="286" width="208" height="30" rx="10" fill="rgba(239,68,68,0.92)"/>
+      <text x="95" y="306" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">Remove</text>
+    </g>
+  </g>
+</svg>
+
+
